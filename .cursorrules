@@ -1,0 +1,37 @@
+# NordicGreen Hub — project rules
+
+This is a Data Architecture portfolio project at Digia-level consulting quality.
+The domain is ESG / CSRD energy and carbon reporting for a Finnish commercial
+property manager (Helsinki, Espoo, Vantaa).
+
+## Diagrams
+- Write every architecture, data-flow, and context diagram in Mermaid.
+- Prefer flowchart, sequence, or ER diagrams that stay readable in Markdown.
+- Keep diagram labels in English unless a source-system name is Finnish.
+
+## Decisions
+- Record every material architecture, modelling, security, and FinOps decision
+  as an ADR under docs/adr/.
+- An ADR states context, options, decision, consequences, and GDPR / lineage impact.
+- Do not introduce a new store, pipeline pattern, or allocation rule without an ADR.
+
+## GDPR
+- Treat tenant and contact fields from building-manager Excel as personal data.
+- Minimise PII in analytical marts; keep direct identifiers in restricted zones.
+- Keep persistent data, backups, and logs in the EU/EEA.
+- Honour retention, access logging, and purpose limitation in designs and code.
+
+## Data lineage
+- Every curated dataset and published KPI must be traceable to source system,
+  ingest identity, transformation version, and reference-data version
+  (emission factors, floor area, allocation keys, FMI station mapping).
+- Restatements are explicit and auditable; silent overwrites of published
+  CSRD figures are not allowed.
+
+## Delivery
+- Discovery and architecture documents live under docs/.
+- Raw source samples live under data/raw/.
+- Transformation models live under dbt_project/.
+- Ingest and utility scripts live under scripts/.
+- Prefer batch, cost-aware designs that fit the FinOps constraints in
+  docs/01_discovery.md.

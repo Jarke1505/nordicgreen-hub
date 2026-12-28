@@ -1,0 +1,12 @@
+# Local PoC warehouse
+data/poc/*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets and OS noise
+.env
+.DS_Store

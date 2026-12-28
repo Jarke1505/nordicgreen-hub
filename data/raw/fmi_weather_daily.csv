@@ -1,0 +1,277 @@
+observation_date,city,station,t_mean_c,source
+2026-11-28,HKI,Kaisaniemi / 100971,1.0,FMI open data
+2026-10-12,Helsingfors,Kaisaniemi / 100971,,FMI open data
+2026-11-26,Vantaa,Helsinki-Vantaa airport / 100968,-0.6,FMI open data
+2026-10-10,Vantaa,Helsinki-Vantaa airport / 100968,7.3,FMI open data
+2026-12-17,Espoo,Tapiola / 101004,-3.3,FMI open data
+2026-11-27,Espoo,Tapiola / 101004,2.8,FMI open data
+2026-11-28,Vantaa,Helsinki-Vantaa airport / 100968,-2.5,FMI open data
+2026-11-09,Helsingfors,Kaisaniemi / 100971,3.1,FMI open data
+2026-12-16,Helsinki,Kaisaniemi / 100971,-1.0,FMI open data
+2026-10-18,Vanda,Helsinki-Vantaa airport / 100968,4.1,FMI open data
+2026-11-15,HKI,Kaisaniemi / 100971,0.4,FMI open data
+2026-11-08,HKI,Kaisaniemi / 100971,3.2,FMI open data
+2026-11-30,Espoo,Tapiola / 101004,1.5,FMI open data
+2026-10-29,Espoo,Tapiola / 101004,1.6,FMI open data
+2026-12-21,Vanda,Helsinki-Vantaa airport / 100968,-5.9,FMI open data
+2026-10-11,Helsinki,Kaisaniemi / 100971,4.9,FMI open data
+27/11/2026,Helsinki,Kaisaniemi / 100971,2.5,FMI open data
+2026-12-27,Vantaa,Helsinki-Vantaa airport / 100968,-5.1,FMI open data
+2026-10-17,Helsingfors,Kaisaniemi / 100971,7.2,FMI open data
+05.10.2026,Vantaa,Helsinki-Vantaa airport / 100968,7.5,FMI open data
+22.12.2026,ESPOO,Tapiola / 101004,-3.6,FMI open data
+2026-11-09,Vanda,Helsinki-Vantaa airport / 100968,3.2,FMI open data
+2026-12-08,Helsinki,Kaisaniemi / 100971,-1.2,FMI open data
+2026-11-16,Vanda,Helsinki-Vantaa airport / 100968,0.7,FMI open data
+2026-12-08,ESPOO,Tapiola / 101004,0.9,FMI open data
+2026-11-25,Vanda,Helsinki-Vantaa airport / 100968,-0.9,FMI open data
+2026-12-14,Vanda,Helsinki-Vantaa airport / 100968,-0.2,FMI open data
+2026-10-21,Vantaa,Helsinki-Vantaa airport / 100968,4.1,FMI open data
+2026-11-07,HKI,Kaisaniemi / 100971,2.5,FMI open data
+2026-12-12,Espoo,Tapiola / 101004,-1.1,FMI open data
+2026-12-11,Espoo,Tapiola / 101004,-0.7,FMI open data
+2026-12-19,Vantaa,Helsinki-Vantaa airport / 100968,-1.6,FMI open data
+2026-10-27,Vantaa,Helsinki-Vantaa airport / 100968,4.5,FMI open data
+2026-11-02,Vanda,Helsinki-Vantaa airport / 100968,5.7,FMI open data
+2026-12-09,Espoo,Tapiola / 101004,-0.6,FMI open data
+2026-12-07,Vantaa,Helsinki-Vantaa airport / 100968,-1.9,FMI open data
+2026-12-26,Vantaa,Helsinki-Vantaa airport / 100968,-6.5,FMI open data
+01.11.2026,Vanda,Helsinki-Vantaa airport / 100968,2.5,FMI open data
+2026-10-23,Vanda,Helsinki-Vantaa airport / 100968,3.9,FMI open data
+2026-12-28,Helsinki,Kaisaniemi / 100971,-4.2,FMI open data
+2026-10-27,Espoo,Tapiola / 101004,4.3,FMI open data
+2026-11-01,ESPOO,Tapiola / 101004,5.6,FMI open data
+2026-10-02,Helsinki,Kaisaniemi / 100971,8.3,FMI open data
+2026-11-03,Vanda,Helsinki-Vantaa airport / 100968,0.6,FMI open data
+07.11.2026,Vantaa,Helsinki-Vantaa airport / 100968,3.4,FMI open data
+2026-10-24,Helsinki,Kaisaniemi / 100971,8.3,FMI open data
+2026-11-24,Helsinki,Kaisaniemi / 100971,0.7,FMI open data
+2026-12-18,Vantaa,Helsinki-Vantaa airport / 100968,-3.4,FMI open data
+2026-10-16,Espoo,Tapiola / 101004,8.2,FMI open data
+2026-10-01,Vantaa,Helsinki-Vantaa airport / 100968,7.1,FMI open data
+2026-10-18,Espoo,Tapiola / 101004,5.2,FMI open data
+2026-12-31,Helsinki,Kaisaniemi / 100971,0.1,FMI open data
+2026-12-02,HKI,Kaisaniemi / 100971,1.5,FMI open data
+2026-10-15,Vantaa,Helsinki-Vantaa airport / 100968,6.9,FMI open data
+26.10.2026,Espoo,Tapiola / 101004,5.1,FMI open data
+2026-10-10,Helsinki,Kaisaniemi / 100971,6.1,FMI open data
+2026-11-28,Espoo,Tapiola / 101004,-0.8,FMI open data
+2026-12-04,Helsinki,Kaisaniemi / 100971,-2.3,FMI open data
+2026-11-27,Vantaa,Helsinki-Vantaa airport / 100968,-2.4,FMI open data
+2026-10-07,Espoo,Tapiola / 101004,12.8,FMI open data
+2026-10-07,Helsinki,Kaisaniemi / 100971,8.7,FMI open data
+30/10/2026,Helsinki,Kaisaniemi / 100971,4.0,FMI open data
+2026-12-05,Vantaa,Helsinki-Vantaa airport / 100968,-2.2,FMI open data
+2026-11-02,Espoo,Tapiola / 101004,4.2,FMI open data
+2026-12-15,ESPOO,Tapiola / 101004,-3.9,FMI open data
+2026-12-20,Vantaa,Helsinki-Vantaa airport / 100968,-3.5,FMI open data
+2026-10-08,Espoo,Tapiola / 101004,,FMI open data
+07.12.2026,Espoo,Tapiola / 101004,0.2,FMI open data
+2026-11-20,Vanda,Helsinki-Vantaa airport / 100968,1.8,FMI open data
+2026-10-25,Helsinki,Kaisaniemi / 100971,8.0,FMI open data
+2026-10-19,Helsingfors,Kaisaniemi / 100971,6.3,FMI open data
+2026-10-04,Espoo,Tapiola / 101004,8.5,FMI open data
+2026-11-13,Vantaa,Helsinki-Vantaa airport / 100968,4.8,FMI open data
+2026-10-23,Espoo,Tapiola / 101004,6.1,FMI open data
+2026-12-31,Espoo,Tapiola / 101004,-5.6,FMI open data
+2026-10-26,Vantaa,Helsinki-Vantaa airport / 100968,4.0,FMI open data
+2026-10-22,Helsinki,Kaisaniemi / 100971,4.7,FMI open data
+2026-12-06,Vantaa,Helsinki-Vantaa airport / 100968,-3.5,FMI open data
+12/11/2026,HKI,Kaisaniemi / 100971,1.0,FMI open data
+2026-10-17,Espoo,Tapiola / 101004,6.5,FMI open data
+2026-12-31,Vantaa,Helsinki-Vantaa airport / 100968,-7.3,FMI open data
+2026-10-18,Helsinki,Kaisaniemi / 100971,5.0,FMI open data
+2026-12-04,Espoo,Tapiola / 101004,0.8,FMI open data
+2026-11-21,Vantaa,Helsinki-Vantaa airport / 100968,-0.3,FMI open data
+2026-10-06,Helsingfors,Kaisaniemi / 100971,6.2,FMI open data
+2026-10-29,Espoo,Tapiola / 101004,1.6,FMI open data
+2026-10-15,Helsinki,Kaisaniemi / 100971,10.1,FMI open data
+2026-10-29,Helsingfors,Kaisaniemi / 100971,6.4,FMI open data
+2026-12-16,Helsinki,Kaisaniemi / 100971,-1.0,FMI open data
+2026-10-16,Helsingfors,Kaisaniemi / 100971,6.3,FMI open data
+2026-11-24,Vantaa,Helsinki-Vantaa airport / 100968,-2.3,FMI open data
+2026-10-09,Helsinki,Kaisaniemi / 100971,8.3,FMI open data
+2026-12-25,ESPOO,Tapiola / 101004,-4.5,FMI open data
+2026-11-29,Espoo,Tapiola / 101004,-0.3,FMI open data
+2026-10-11,Vantaa,Helsinki-Vantaa airport / 100968,4.4,FMI open data
+2026-12-01,Helsinki,Kaisaniemi / 100971,0.4,FMI open data
+2026-11-12,ESPOO,Tapiola / 101004,2.1,FMI open data
+2026-10-17,Vantaa,Helsinki-Vantaa airport / 100968,4.2,FMI open data
+2026-12-05,Helsingfors,Kaisaniemi / 100971,0.5,FMI open data
+2026-10-14,Helsinki,Kaisaniemi / 100971,2.6,FMI open data
+2026-10-14,ESPOO,Tapiola / 101004,7.1,FMI open data
+2026-11-11,Vantaa,Helsinki-Vantaa airport / 100968,1.7,FMI open data
+2026-11-05,Espoo,Tapiola / 101004,4.8,FMI open data
+2026-12-15,Helsinki,Kaisaniemi / 100971,-0.0,FMI open data
+2026-11-18,Espoo,Tapiola / 101004,2.3,FMI open data
+2026-12-11,Vantaa,Helsinki-Vantaa airport / 100968,-4.0,FMI open data
+2026-12-10,HKI,Kaisaniemi / 100971,-1.5,FMI open data
+2026-11-16,Helsinki,Kaisaniemi / 100971,4.3,FMI open data
+2026-10-20,Espoo,Tapiola / 101004,6.2,FMI open data
+2026-12-28,Vantaa,Helsinki-Vantaa airport / 100968,-4.3,FMI open data
+2026-12-02,Espoo,Tapiola / 101004,0.9,FMI open data
+2026-10-03,Vantaa,Helsinki-Vantaa airport / 100968,7.1,FMI open data
+2026-11-20,Helsinki,Kaisaniemi / 100971,5.2,FMI open data
+2026-11-04,Vanda,Helsinki-Vantaa airport / 100968,-0.0,FMI open data
+2026-12-18,Helsingfors,Kaisaniemi / 100971,-2.8,FMI open data
+2026-10-28,HKI,Kaisaniemi / 100971,3.7,FMI open data
+2026-12-22,Vantaa,Helsinki-Vantaa airport / 100968,-5.2,FMI open data
+2026-12-29,Espoo,Tapiola / 101004,-4.7,FMI open data
+2026-10-20,Vantaa,Helsinki-Vantaa airport / 100968,5.5,FMI open data
+2026-10-30,ESPOO,Tapiola / 101004,3.3,FMI open data
+2026-12-25,Vantaa,Helsinki-Vantaa airport / 100968,-6.7,FMI open data
+22.11.2026,HKI,Kaisaniemi / 100971,3.5,FMI open data
+2026-10-08,Espoo,Tapiola / 101004,,FMI open data
+2026-12-27,ESPOO,Tapiola / 101004,-1.6,FMI open data
+05.11.2026,HKI,Kaisaniemi / 100971,5.0,FMI open data
+2026-10-15,Espoo,Tapiola / 101004,5.5,FMI open data
+2026-12-20,Espoo,Tapiola / 101004,-3.6,FMI open data
+2026-12-30,Vantaa,Helsinki-Vantaa airport / 100968,-5.8,FMI open data
+2026-12-29,Vanda,Helsinki-Vantaa airport / 100968,-2.4,FMI open data
+2026-10-12,Espoo,Tapiola / 101004,7.1,FMI open data
+2026-12-10,Vantaa,Helsinki-Vantaa airport / 100968,-1.7,FMI open data
+2026-12-23,Vanda,Helsinki-Vantaa airport / 100968,-6.6,FMI open data
+2026-11-22,Vanda,Helsinki-Vantaa airport / 100968,-1.3,FMI open data
+2026-10-30,Vantaa,Helsinki-Vantaa airport / 100968,3.4,FMI open data
+2026-11-20,Espoo,Tapiola / 101004,3.7,FMI open data
+2026-10-31,Vantaa,Helsinki-Vantaa airport / 100968,3.9,FMI open data
+2026-11-26,Espoo,Tapiola / 101004,0.1,FMI open data
+2026-10-22,Vantaa,Helsinki-Vantaa airport / 100968,1.8,FMI open data
+13.12.2026,Helsingfors,Kaisaniemi / 100971,-0.8,FMI open data
+2026-11-18,HKI,Kaisaniemi / 100971,3.1,FMI open data
+2026-10-04,Vantaa,Helsinki-Vantaa airport / 100968,8.4,FMI open data
+2026-12-07,Helsinki,Kaisaniemi / 100971,0.2,FMI open data
+2026-12-30,Helsingfors,Kaisaniemi / 100971,-5.5,FMI open data
+2026-10-02,Vantaa,Helsinki-Vantaa airport / 100968,6.0,FMI open data
+2026-12-24,Espoo,Tapiola / 101004,-0.2,FMI open data
+2026-12-03,Helsinki,Kaisaniemi / 100971,-1.3,FMI open data
+2026-11-13,Espoo,Tapiola / 101004,3.6,FMI open data
+2026-11-17,Helsinki,Kaisaniemi / 100971,4.3,FMI open data
+2026-11-21,Helsinki,Kaisaniemi / 100971,1.2,FMI open data
+2026-10-06,Vantaa,Helsinki-Vantaa airport / 100968,5.3,FMI open data
+2026-11-01,Helsingfors,Kaisaniemi / 100971,1.2,FMI open data
+2026-11-15,ESPOO,Tapiola / 101004,2.6,FMI open data
+2026-12-30,Espoo,Tapiola / 101004,-1.8,FMI open data
+2026-10-16,Vanda,Helsinki-Vantaa airport / 100968,5.1,FMI open data
+2026-12-25,Helsinki,Kaisaniemi / 100971,-1.9,FMI open data
+2026-11-19,Espoo,Tapiola / 101004,0.5,FMI open data
+2026-11-29,Helsinki,Kaisaniemi / 100971,-1.8,FMI open data
+2026-10-31,ESPOO,Tapiola / 101004,5.3,FMI open data
+24.12.2026,Helsinki,Kaisaniemi / 100971,-2.2,FMI open data
+2026-10-01,Helsinki,Kaisaniemi / 100971,9.7,FMI open data
+2026-11-06,Vantaa,Helsinki-Vantaa airport / 100968,0.5,FMI open data
+2026-10-26,Helsingfors,Kaisaniemi / 100971,4.9,FMI open data
+2026-10-13,Helsingfors,Kaisaniemi / 100971,5.8,FMI open data
+29/11/2026,Vantaa,Helsinki-Vantaa airport / 100968,0.0,FMI open data
+2026-11-19,Vantaa,Helsinki-Vantaa airport / 100968,-2.6,FMI open data
+2026-12-19,ESPOO,Tapiola / 101004,-3.1,FMI open data
+2026-11-24,ESPOO,Tapiola / 101004,0.2,FMI open data
+2026-12-05,Espoo,Tapiola / 101004,0.1,FMI open data
+2026-11-16,ESPOO,Tapiola / 101004,3.9,FMI open data
+2026-11-21,Espoo,Tapiola / 101004,2.3,FMI open data
+2026-11-12,Vanda,Helsinki-Vantaa airport / 100968,0.7,FMI open data
+2026-12-01,Vantaa,Helsinki-Vantaa airport / 100968,1.2,FMI open data
+2026-10-06,ESPOO,Tapiola / 101004,9.2,FMI open data
+2026-11-09,Espoo,Tapiola / 101004,2.8,FMI open data
+2026-11-23,Vantaa,Helsinki-Vantaa airport / 100968,-0.8,FMI open data
+2026-11-25,Helsinki,Kaisaniemi / 100971,3.6,FMI open data
+06.11.2026,Helsingfors,Kaisaniemi / 100971,0.6,FMI open data
+21.10.2026,Espoo,Tapiola / 101004,9.0,FMI open data
+2026-10-05,Helsinki,Kaisaniemi / 100971,6.6,FMI open data
+2026-12-22,Helsingfors,Kaisaniemi / 100971,-4.6,FMI open data
+27/10/2026,Helsingfors,Kaisaniemi / 100971,3.6,FMI open data
+2026-12-14,HKI,Kaisaniemi / 100971,-0.8,FMI open data
+2026-12-09,Helsingfors,Kaisaniemi / 100971,-2.0,FMI open data
+10.10.2026,Espoo,Tapiola / 101004,8.5,FMI open data
+2026-11-06,Espoo,Tapiola / 101004,1.7,FMI open data
+2026-11-15,Vantaa,Helsinki-Vantaa airport / 100968,2.0,FMI open data
+2026-11-22,ESPOO,Tapiola / 101004,-1.0,FMI open data
+2026-12-11,Espoo,Tapiola / 101004,-0.7,FMI open data
+17.11.2026,Espoo,Tapiola / 101004,2.2,FMI open data
+2026-10-13,Vantaa,Helsinki-Vantaa airport / 100968,3.8,FMI open data
+2026-10-19,Espoo,Tapiola / 101004,6.9,FMI open data
+2026-10-23,Helsinki,Kaisaniemi / 100971,4.6,FMI open data
+2026-10-02,Espoo,Tapiola / 101004,7.5,FMI open data
+2026-12-23,Helsinki,Kaisaniemi / 100971,-3.5,FMI open data
+01/10/2026,Espoo,Tapiola / 101004,8.3,FMI open data
+2026-11-23,HKI,Kaisaniemi / 100971,-0.5,FMI open data
+2026-11-08,Espoo,Tapiola / 101004,5.3,FMI open data
+2026-12-10,Espoo,Tapiola / 101004,3.0,FMI open data
+2026-11-30,Vantaa,Helsinki-Vantaa airport / 100968,-2.5,FMI open data
+2026-12-06,Helsinki,Kaisaniemi / 100971,1.3,FMI open data
+2026-12-09,Vantaa,Helsinki-Vantaa airport / 100968,0.1,FMI open data
+2026-11-30,Helsinki,Kaisaniemi / 100971,-0.6,FMI open data
+2026-11-10,Espoo,Tapiola / 101004,4.6,FMI open data
+2026-10-25,Vantaa,Helsinki-Vantaa airport / 100968,6.7,FMI open data
+2026-10-04,Helsinki,Kaisaniemi / 100971,7.5,FMI open data
+2026-10-12,Vanda,Helsinki-Vantaa airport / 100968,9.5,FMI open data
+2026-12-19,Helsinki,Kaisaniemi / 100971,-1.2,FMI open data
+2026-12-08,Vanda,Helsinki-Vantaa airport / 100968,-3.7,FMI open data
+2026-10-29,Vantaa,Helsinki-Vantaa airport / 100968,3.6,FMI open data
+2026-11-26,Helsinki,Kaisaniemi / 100971,-0.9,FMI open data
+2026-12-23,ESPOO,Tapiola / 101004,-1.1,FMI open data
+2026-10-09,Espoo,Tapiola / 101004,6.1,FMI open data
+2026-10-28,ESPOO,Tapiola / 101004,6.7,FMI open data
+2026-10-03,Espoo,Tapiola / 101004,5.4,FMI open data
+2026-10-20,Helsinki,Kaisaniemi / 100971,2.8,FMI open data
+2026-12-14,Espoo,Tapiola / 101004,-1.4,FMI open data
+2026-10-07,Vantaa,Helsinki-Vantaa airport / 100968,5.1,FMI open data
+2026-11-03,Helsingfors,Kaisaniemi / 100971,4.3,FMI open data
+21.10.2026,HKI,Kaisaniemi / 100971,5.7,FMI open data
+2026-12-24,Vantaa,Helsinki-Vantaa airport / 100968,-3.5,FMI open data
+26.12.2026,Espoo,Tapiola / 101004,-5.3,FMI open data
+04/11/2026,Helsinki,Kaisaniemi / 100971,3.3,FMI open data
+2026-12-26,Helsinki,Kaisaniemi / 100971,-2.3,FMI open data
+2026-11-05,Vantaa,Helsinki-Vantaa airport / 100968,,FMI open data
+2026-10-03,Helsinki,Kaisaniemi / 100971,9.0,FMI open data
+2026-10-31,Helsinki,Kaisaniemi / 100971,2.9,FMI open data
+2026-12-16,Vanda,Helsinki-Vantaa airport / 100968,-0.8,FMI open data
+2026-12-29,Helsingfors,Kaisaniemi / 100971,-3.8,FMI open data
+2026-12-11,Helsinki,Kaisaniemi / 100971,-0.1,FMI open data
+19/10/2026,Vantaa,Helsinki-Vantaa airport / 100968,1.5,FMI open data
+2026-10-08,Vantaa,Helsinki-Vantaa airport / 100968,5.1,FMI open data
+2026-11-07,Espoo,Tapiola / 101004,1.4,FMI open data
+2026-12-12,Helsinki,Kaisaniemi / 100971,1.7,FMI open data
+2026-10-13,ESPOO,Tapiola / 101004,6.0,FMI open data
+2026-11-14,Espoo,Tapiola / 101004,1.9,FMI open data
+2026-12-18,Espoo,Tapiola / 101004,-4.0,FMI open data
+2026-11-08,Vantaa,Helsinki-Vantaa airport / 100968,4.1,FMI open data
+2026-10-24,Espoo,Tapiola / 101004,1.8,FMI open data
+14.10.2026,Vantaa,Helsinki-Vantaa airport / 100968,7.4,FMI open data
+2026-12-28,Espoo,Tapiola / 101004,-3.5,FMI open data
+2026-10-08,Helsinki,Kaisaniemi / 100971,8.9,FMI open data
+2026-10-25,Espoo,Tapiola / 101004,5.3,FMI open data
+2026-10-11,Espoo,Tapiola / 101004,6.4,FMI open data
+2026-12-13,Vanda,Helsinki-Vantaa airport / 100968,-1.1,FMI open data
+14/11/2026,Vantaa,Helsinki-Vantaa airport / 100968,-0.0,FMI open data
+13.12.2026,Espoo,Tapiola / 101004,-5.5,FMI open data
+2026-12-01,Espoo,Tapiola / 101004,3.5,FMI open data
+2026-10-09,Vantaa,Helsinki-Vantaa airport / 100968,4.9,FMI open data
+2026-12-21,HKI,Kaisaniemi / 100971,0.1,FMI open data
+2026-11-17,Vanda,Helsinki-Vantaa airport / 100968,1.9,FMI open data
+2026-11-02,Helsinki,Kaisaniemi / 100971,3.3,FMI open data
+2026-12-15,Vantaa,Helsinki-Vantaa airport / 100968,-0.9,FMI open data
+2026-11-11,Espoo,Tapiola / 101004,1.9,FMI open data
+2026-11-25,Espoo,Tapiola / 101004,1.4,FMI open data
+2026-10-05,Espoo,Tapiola / 101004,7.9,FMI open data
+2026-11-13,HKI,Kaisaniemi / 100971,2.6,FMI open data
+2026-10-24,Vantaa,Helsinki-Vantaa airport / 100968,4.2,FMI open data
+2026-11-04,ESPOO,Tapiola / 101004,3.1,FMI open data
+2026-10-28,Vantaa,Helsinki-Vantaa airport / 100968,1.4,FMI open data
+2026-12-12,Vantaa,Helsinki-Vantaa airport / 100968,-4.7,FMI open data
+2026-12-27,Helsingfors,Kaisaniemi / 100971,-6.5,FMI open data
+2026-12-06,Espoo,Tapiola / 101004,-2.6,FMI open data
+2026-11-18,Vantaa,Helsinki-Vantaa airport / 100968,1.5,FMI open data
+2026-12-20,Helsinki,Kaisaniemi / 100971,-2.7,FMI open data
+2026-12-16,Espoo,Tapiola / 101004,-1.5,FMI open data
+2026-12-03,Espoo,Tapiola / 101004,-1.3,FMI open data
+2026-11-03,Espoo,Tapiola / 101004,3.6,FMI open data
+2026-12-21,Espoo,Tapiola / 101004,-2.3,FMI open data
+23.11.2026,Espoo,Tapiola / 101004,0.8,FMI open data
+2026-11-11,HKI,Kaisaniemi / 100971,3.6,FMI open data
+2026-11-10,HKI,Kaisaniemi / 100971,4.9,FMI open data
+2026-12-17,Vanda,Helsinki-Vantaa airport / 100968,-1.0,FMI open data
+2026-11-19,Helsingfors,Kaisaniemi / 100971,1.4,FMI open data
+2026-12-17,Helsingfors,Kaisaniemi / 100971,-3.6,FMI open data
+2026-11-10,Vanda,Helsinki-Vantaa airport / 100968,-0.2,FMI open data
+2026-12-02,Vantaa,Helsinki-Vantaa airport / 100968,1.6,FMI open data
