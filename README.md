@@ -33,6 +33,7 @@ The design follows Medallion integration (Bronze → Silver → Gold) and a Kimb
 | [`docs/03_data_model.md`](docs/03_data_model.md) | Glossary, ER model, DQ rules, grain and SCD |
 | [`docs/04_to_be_architecture.md`](docs/04_to_be_architecture.md) | Target platform, security, FinOps, PoC mapping |
 | [`docs/05_poc_runbook.md`](docs/05_poc_runbook.md) | How to run and verify the local pipeline |
+| [`docs/review/proof_pack.md`](docs/review/proof_pack.md) | Review proof pack: lineage, quarantine funnel, DQ catalog, demo track |
 
 Architecture decisions:
 
